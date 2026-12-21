@@ -48,4 +48,8 @@
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/Veena-121/leetcode/tree/master/1929-concatenation-of-array) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/Veena-121/leetcode/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
