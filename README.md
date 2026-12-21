@@ -51,5 +51,6 @@
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/Veena-121/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Veena-121/leetcode/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
