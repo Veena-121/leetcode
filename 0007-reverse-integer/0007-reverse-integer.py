@@ -6,7 +6,7 @@ class Solution:
 
         while num>0:
             dig = num%10
-            if rev >limit//10:
+            if rev >limit//10 or(rev==limit//10 and dig>limit%10):
                 return 0
             rev=rev*10+dig
             num=num//10
