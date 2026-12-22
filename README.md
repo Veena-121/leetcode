@@ -6,6 +6,7 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Veena-121/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/Veena-121/leetcode/tree/master/0053-maximum-subarray) |
+| [0268-missing-number](https://github.com/Veena-121/leetcode/tree/master/0268-missing-number) |
 | [1929-concatenation-of-array](https://github.com/Veena-121/leetcode/tree/master/1929-concatenation-of-array) |
 ## Divide and Conquer
 |  |
@@ -41,6 +42,7 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Veena-121/leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Veena-121/leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0268-missing-number](https://github.com/Veena-121/leetcode/tree/master/0268-missing-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -55,4 +57,17 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/Veena-121/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Veena-121/leetcode/tree/master/0009-palindrome-number) |
+| [0268-missing-number](https://github.com/Veena-121/leetcode/tree/master/0268-missing-number) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Veena-121/leetcode/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Veena-121/leetcode/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Veena-121/leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
