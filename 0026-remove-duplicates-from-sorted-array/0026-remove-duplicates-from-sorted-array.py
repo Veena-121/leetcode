@@ -15,6 +15,8 @@ class Solution:
         #2POINTER
         n=len(nums)
         i=0
+        if n==1:
+            return 1
         for j in range(n):
             if nums[i]!=nums[j]:
                 i+=1
