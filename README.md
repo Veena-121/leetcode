@@ -6,6 +6,7 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Veena-121/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/Veena-121/leetcode/tree/master/0053-maximum-subarray) |
+| [0189-rotate-array](https://github.com/Veena-121/leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Veena-121/leetcode/tree/master/0268-missing-number) |
 | [1929-concatenation-of-array](https://github.com/Veena-121/leetcode/tree/master/1929-concatenation-of-array) |
 ## Divide and Conquer
@@ -32,6 +33,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Veena-121/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/Veena-121/leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Veena-121/leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0189-rotate-array](https://github.com/Veena-121/leetcode/tree/master/0189-rotate-array) |
 | [0876-middle-of-the-linked-list](https://github.com/Veena-121/leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
@@ -57,6 +59,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/Veena-121/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Veena-121/leetcode/tree/master/0009-palindrome-number) |
+| [0189-rotate-array](https://github.com/Veena-121/leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Veena-121/leetcode/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
