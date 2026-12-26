@@ -6,6 +6,7 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Veena-121/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/Veena-121/leetcode/tree/master/0053-maximum-subarray) |
+| [0078-subsets](https://github.com/Veena-121/leetcode/tree/master/0078-subsets) |
 | [0189-rotate-array](https://github.com/Veena-121/leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Veena-121/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Veena-121/leetcode/tree/master/0283-move-zeroes) |
@@ -71,9 +72,14 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Veena-121/leetcode/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/Veena-121/leetcode/tree/master/0268-missing-number) |
 ## Sorting
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Veena-121/leetcode/tree/master/0268-missing-number) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Veena-121/leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
