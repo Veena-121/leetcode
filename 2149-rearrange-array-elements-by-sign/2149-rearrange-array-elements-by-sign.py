@@ -21,11 +21,10 @@ class Solution:
         p=0
         neg=1
         for i in range(n):
-            if nums[i]>0 and p<n:
+            if nums[i]>=0:
                 res[p]= nums[i]
                 p+=2
-            elif nums[i] <0 and neg<n:
-                
+            else:
                 res[neg]=nums[i]
                 neg+=2
         return res
