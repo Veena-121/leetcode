@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Veena-121/leetcode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Veena-121/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/Veena-121/leetcode/tree/master/0053-maximum-subarray) |
 | [0078-subsets](https://github.com/Veena-121/leetcode/tree/master/0078-subsets) |
@@ -46,6 +47,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Veena-121/leetcode/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/Veena-121/leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Veena-121/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0268-missing-number](https://github.com/Veena-121/leetcode/tree/master/0268-missing-number) |
