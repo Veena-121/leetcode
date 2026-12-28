@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Veena-121/leetcode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Veena-121/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0048-rotate-image](https://github.com/Veena-121/leetcode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Veena-121/leetcode/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/Veena-121/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/Veena-121/leetcode/tree/master/0078-subsets) |
@@ -74,6 +75,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/Veena-121/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Veena-121/leetcode/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/Veena-121/leetcode/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/Veena-121/leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Veena-121/leetcode/tree/master/0268-missing-number) |
 ## Binary Search
@@ -100,5 +102,6 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Veena-121/leetcode/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/Veena-121/leetcode/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
