@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/Veena-121/leetcode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Veena-121/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/Veena-121/leetcode/tree/master/0053-maximum-subarray) |
+| [0073-set-matrix-zeroes](https://github.com/Veena-121/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/Veena-121/leetcode/tree/master/0078-subsets) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Veena-121/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Veena-121/leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -53,6 +54,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Veena-121/leetcode/tree/master/0001-two-sum) |
+| [0073-set-matrix-zeroes](https://github.com/Veena-121/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/Veena-121/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/Veena-121/leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Veena-121/leetcode/tree/master/0142-linked-list-cycle-ii) |
@@ -95,4 +97,8 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Veena-121/leetcode/tree/master/0128-longest-consecutive-sequence) |
+## Matrix
+|  |
+| ------- |
+| [0073-set-matrix-zeroes](https://github.com/Veena-121/leetcode/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
